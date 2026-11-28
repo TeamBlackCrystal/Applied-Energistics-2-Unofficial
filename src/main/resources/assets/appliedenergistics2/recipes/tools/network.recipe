@@ -30,3 +30,17 @@ shaped=
     oredictionary:ingotIron ae2:ItemMaterial.Cell4kPart _,
     _ _ ae2:BlockEnergyCell
     -> ae2:ToolColorApplicator
+
+shapeless=
+    ae2:ItemMaterial.EngProcessor ae2:ItemMaterial.Wireless ae2:ToolNetworkTool
+    -> ae2:ToolWirelessKit
+
+shapeless=
+    ae2:ToolWirelessKit
+    -> ae2:ToolWirelessKit
+
+shaped=
+    ae2:ItemMaterial.Wireless _ ae2:ItemMaterial.Wireless,
+    ae2:ItemMaterial.EngProcessor monitor ae2:ItemMaterial.EngProcessor,
+    ae2:ItemMaterial.PurifiedFluixCrystal ae2:ItemMaterial.PurifiedFluixCrystal ae2:ItemMaterial.PurifiedFluixCrystal
+    -> ae2:ToolNetworkVisualiser

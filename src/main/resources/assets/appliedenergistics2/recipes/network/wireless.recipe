@@ -20,3 +20,43 @@ shaped=
     oredictionary:dustFluix certusCrystal dustEnder,
     oredictionary:ingotIron oredictionary:ingotIron oredictionary:ingotIron,
     -> 2 ae2:ItemMaterial.WirelessBooster
+
+shaped=
+    ae2:ItemMaterial.PurifiedFluixCrystal ae2:ItemMaterial.EngProcessor ae2:ItemMaterial.PurifiedFluixCrystal,
+    oredictionary:ingotIron ae2:ItemMaterial.Wireless oredictionary:ingotIron,
+    ae2:ItemMaterial.PurifiedFluixCrystal ae2:ItemMaterial.EngProcessor ae2:ItemMaterial.PurifiedFluixCrystal
+    -> ae2:BlockWirelessConnector
+
+shapeless= ae2:BlockWirelessConnector:1 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:2 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:3 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:4 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:5 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:6 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:7 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:8 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:9 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:10 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:11 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:12 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:13 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:14 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:15 -> ae2:BlockWirelessConnector
+shapeless= ae2:BlockWirelessConnector:16 -> ae2:BlockWirelessConnector
+
+shapeless= ae2:BlockWirelessHub:1 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:2 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:3 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:4 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:5 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:6 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:7 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:8 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:9 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:10 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:11 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:12 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:13 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:14 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:15 -> ae2:BlockWirelessHub
+shapeless= ae2:BlockWirelessHub:16 -> ae2:BlockWirelessHub

@@ -9,3 +9,9 @@ shaped=
     oredictionary:ingotIron _ _,
     oredictionary:ingotIron fluixCrystal oredictionary:ingotIron
     -> ae2:BlockCharger
+
+shaped=
+    ae2:BlockQuartzGrowthAccelerator mc:hopper ae2:BlockQuartzGrowthAccelerator,
+    ae2:BlockQuartzGrowthAccelerator mc:chest ae2:BlockQuartzGrowthAccelerator,
+    ae2:BlockQuartzGrowthAccelerator ae2:CableGlass.Transparent ae2:BlockQuartzGrowthAccelerator
+    -> ae2:BlockCrystalGrowthChamber
