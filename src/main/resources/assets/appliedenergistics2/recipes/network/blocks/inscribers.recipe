@@ -3,3 +3,9 @@ shaped=
     fluixCrystal _ oredictionary:ingotIron,
     oredictionary:ingotIron mc:sticky_piston oredictionary:ingotIron
     -> ae2:BlockInscriber
+
+shaped=
+    oredictionary:ingotIron mc:hopper oredictionary:ingotIron,
+    ae2:ItemMaterial.EngProcessor ae2:BlockInscriber ae2:ItemMaterial.EngProcessor,
+    oredictionary:ingotIron mc:hopper oredictionary:ingotIron
+    -> ae2:BlockAdvancedInscriber
